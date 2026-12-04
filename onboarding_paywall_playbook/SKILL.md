@@ -10,6 +10,8 @@
 
 - Não use esta skill para estratégia geral de preço, para validar uma ideia nova de app ou para funis B2B com vendas consultivas.
 
+- Use esta skill para qualquer nicho de app de consumo e adapte as perguntas, a dor e o resultado ao problema do usuário e não ao exemplo do caso.
+
 ## Diagnostique o funil primeiro
 
 - Colete os três números do funil antes de mudar qualquer tela.

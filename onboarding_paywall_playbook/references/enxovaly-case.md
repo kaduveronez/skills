@@ -1,5 +1,7 @@
 # Caso Enxovaly
 
+Este caso é só um exemplo aplicado. A skill não depende dele e vale para qualquer nicho de app de consumo. Use o caso para ver o método em ação e troque a dor, as perguntas e o resultado pelo contexto do app que você está avaliando.
+
 Reel de Gabriel Buzzi, publicado em 2026-12-03, sobre o app brasileiro de enxoval de bebê Enxovaly.
 
 ## O que estava errado antes
