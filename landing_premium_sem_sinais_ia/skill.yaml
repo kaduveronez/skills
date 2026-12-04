@@ -1,0 +1,5 @@
+name: "landing_premium_sem_sinais_ia"
+title: "Landing Premium sem Sinais de IA"
+description: "Audita uma landing page em busca dos sinais que denunciam design feito por IA e reconstrói ela em 6 passos até ficar premium."
+category: "Work and knowledge"
+include_in_prompt: false

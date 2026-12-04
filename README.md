@@ -8,6 +8,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 - **Comerciais em Motion 3D com Código** (`comerciais_motion_3d/`) — cria comerciais em motion 3D em um único arquivo HTML com three.js, do storyboard ao MP4, sem Blender e sem IA de vídeo, com o guia de Lucas Taguchi e o método Motion 100 por cento.
 - **Storyboard de Comercial** (`storyboard_comercial/`) — escreve o storyboard de um comercial em 6 quadros e 4 tempos e transforma ele em filme com o pedido-mestre.
 - **Som e Reels de Motion** (`som_e_reels_motion/`) — desenha o som de um comercial em motion 3D e monta o Reels em volta dele, do gancho à vinheta.
+- **Landing Premium sem Sinais de IA** (`landing_premium_sem_sinais_ia/`) — audita uma landing page em busca dos sinais que denunciam design feito por IA e reconstrói ela em 6 passos até ficar premium.
 
 ## Como usar
 

@@ -1,0 +1,121 @@
+# Landing Premium sem Sinais de IA
+
+## Quando usar
+
+- Use esta skill quando o usuário pedir para revisar uma landing page que parece feita por ChatGPT ou por IA.
+
+- Use esta skill quando o usuário pedir para deixar uma landing page com cara premium e sem os clichês de design de IA.
+
+- Use esta skill para qualquer empresa ou nicho e adapte o produto, o texto e o visual ao problema do usuário e não ao exemplo do caso.
+
+- Não use esta skill para criar uma landing page do zero sem antes auditar o que já existe.
+
+## A ideia central
+
+- Todo mundo reconhece uma página feita por IA em poucos segundos e são os detalhes que entregam.
+
+- Tirar os sinais não basta porque uma página sem nenhum sinal fica limpa mas esquecível.
+
+- O trabalho tem duas partes e em ordem, primeiro auditar e tirar os sinais e depois aplicar os 6 passos premium.
+
+- Faça uma ideia forte por página e deixe ela comandar o layout, a tipografia e o movimento.
+
+## A auditoria dos 20 sinais
+
+- Audite a página antes de mudar qualquer pixel e liste cada sinal com o lugar exato onde ele vive.
+
+- Procure os sinais de texto com pontos entre palavras, rótulo em maiúsculas acima de todo título, uma palavra em itálico no título, frases de duas palavras com ponto no meio e palavras de efeito como transforma e sem esforço.
+
+- Procure os sinais visuais com ícone de brilho, bolinhas verdes, luzes borradas atrás do texto, bordas coloridas, efeito de foto pontilhada e três cartões com ícone em fila.
+
+- Procure os sinais de estrutura com seções numeradas, dados dentro de cartões, selo em forma de pílula com a palavra novo e estatísticas inventadas sem fonte.
+
+- Procure o sinal de tipografia com a fonte Instrument Serif usada como atalho de sofisticação.
+
+- Diga ao usuário quantos sinais a página tem e onde cada um está antes de propor a direção.
+
+- Leia a lista completa com os 20 sinais em references/sinais-20.md.
+
+## Os 6 passos premium
+
+- Aplique os 6 passos depois da auditoria e nesta ordem.
+
+- Use uma letra gigante de ponta a ponta como primeiro passo e deixe o nome do produto ocupar a largura da tela.
+
+- Deixe o produto flutuar centralizado acima do título como segundo passo e faça ele ser o herói da página.
+
+- Use uma única luz de estúdio com sombra real como terceiro passo e tire os brilhos e as luzes borradas.
+
+- Coloque os dados nos cantos com 60 por cento de espaço vazio como quarto passo e tire os dados de dentro dos cartões.
+
+- Use um único elemento de interface em vidro como quinto passo e não espalhe barras e painéis pela página.
+
+- Use um único movimento sutil como sexto passo e tire as animações que piscam e pulam sem motivo.
+
+- Leia o detalhe de cada passo em references/passos-premium.md.
+
+## As ferramentas para executar
+
+- Use as ferramentas certas para cada parte do trabalho e não peça ao Claude para inventar componentes.
+
+- Use Astryx para montar as telas com os componentes do design system da Meta em https://github.com/meta/astryx
+
+- Use Hallmark para construir em um dos 50 temas e tirar a cara genérica de vibe coding em https://github.com/Nutlope/hallmark
+
+- Use 21st Dev MCP para buscar componentes prontos em um catálogo com mais de 10 mil itens em https://21st.dev/mcp
+
+- Use Hairline para animações de linhas limpas que reagem ao cursor em https://github.com/lucasmarkes/hairline
+
+- Use Unslop para auditar a tela e refazer ela em 9 etapas em https://github.com/heydamir/unslop
+
+- Combine as ferramentas porque juntas elas cobrem o trabalho de um designer da base ao acabamento.
+
+## O texto da página
+
+- Reescreva o texto com palavras do produto e não com frases de demonstração.
+
+- Tire as estatísticas inventadas ou troque por números reais com fonte.
+
+- Tire os rótulos em maiúsculas com espaçamento largo acima de cada título.
+
+- Escreva o título com o que o produto faz e não com um slogan vazio.
+
+- Deixe o botão de ação dizer o que acontece depois do clique.
+
+## Apresente o resultado
+
+- Entregue a lista da auditoria com cada sinal e o lugar onde ele estava.
+
+- Entregue a página refeita com os 6 passos aplicados e diga qual passo mudou cada parte.
+
+- Entregue a comparação lado a lado do antes com 20 sinais e do depois premium.
+
+- Diga quais ferramentas foram usadas e quais modelos ou componentes precisam de crédito.
+
+## Conectores disponíveis
+
+- Use `muse.connector_search` para encontrar outros conectores e `muse.skill_search` para encontrar skills relacionadas.
+
+- Se nada aqui servir, procure na web uma API ou um servidor MCP mantido e configure com [Conectores Personalizados e MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), ou crie um conector personalizado.
+
+## Sites
+
+- [Reel 20 sinais de IA e 6 passos premium](https://www.instagram.com/reel/Dgfm-ECtqL-/) de Andrés Gómez para o método completo com o exemplo Avra One.
+
+- [Astryx](https://github.com/meta/astryx) para o design system da Meta.
+
+- [Hallmark](https://github.com/Nutlope/hallmark) para os 50 temas premium.
+
+- [21st Dev MCP](https://21st.dev/mcp) para o catálogo de componentes.
+
+- [Hairline](https://github.com/lucasmarkes/hairline) para animações de linhas.
+
+- [Unslop](https://github.com/heydamir/unslop) para a auditoria em 9 etapas.
+
+## Alternativas para resultados melhores
+
+- Comece com um esboço no papel antes de pedir código ao Claude.
+
+- Use animações reais com propósito em vez de modelos prontos de IA.
+
+- Teste a página no celular antes de entregar porque é onde as pessoas assistem.
