@@ -1,0 +1,5 @@
+name: "comerciais_motion_3d"
+title: "Comerciais em Motion 3D com Código"
+description: "Cria comerciais em motion 3D em um único arquivo HTML com three.js, do storyboard ao MP4, sem Blender e sem IA de vídeo."
+category: "Work and knowledge"
+include_in_prompt: false

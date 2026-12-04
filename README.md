@@ -5,6 +5,9 @@ Skills de agente de IA criadas com o Muse, todas em português.
 ## Skills
 
 - **Onboarding e Paywall que Convertem** (`onboarding_paywall_playbook/`) — desenha ou diagnostica o funil de onboarding e paywall de um app de consumo que vende o resultado antes do preço, com o playbook do Cal AI e o caso Enxovaly.
+- **Comerciais em Motion 3D com Código** (`comerciais_motion_3d/`) — cria comerciais em motion 3D em um único arquivo HTML com three.js, do storyboard ao MP4, sem Blender e sem IA de vídeo, com o guia de Lucas Taguchi e o método Motion 100 por cento.
+- **Storyboard de Comercial** (`storyboard_comercial/`) — escreve o storyboard de um comercial em 6 quadros e 4 tempos e transforma ele em filme com o pedido-mestre.
+- **Som e Reels de Motion** (`som_e_reels_motion/`) — desenha o som de um comercial em motion 3D e monta o Reels em volta dele, do gancho à vinheta.
 
 ## Como usar
 

@@ -1,0 +1,137 @@
+# Som e Reels de Motion
+
+## Quando usar
+
+- Use esta skill quando o usuário pedir para sonorizar um comercial em motion 3D.
+
+- Use esta skill quando o usuário pedir para montar o Reels em volta dos comerciais com gancho, chamada e vinheta.
+
+- Use esta skill para qualquer marca ou nicho e adapte trilha, efeitos e locução ao tom da marca.
+
+- Não use esta skill para gravar música original ou para mixar um podcast.
+
+## O som que vende
+
+- Lembre que o 3D sai do navegador sem som e que o som é metade da sensação de produto caro.
+
+- Escolha a trilha antes dos efeitos e não comece a música no refrão.
+
+- Faça os acontecimentos caírem na batida da trilha com cada toque, pouso e troca de tela em uma batida.
+
+- Use efeitos gravados de verdade e presos ao que aparece na tela.
+
+- Use um som por objeto e por material com papel, grãos, lata, velcro, motor e pneu conforme a cena.
+
+- Não use plim musical no lugar de efeito de verdade.
+
+- Some um grave curto na assinatura quando o logo trava e use a nota do acorde que a trilha está tocando naquele momento.
+
+- Coloque os efeitos pelo código quando o vídeo for gerado em código e trave cada som à animação no quadro exato em que a coisa acontece na tela.
+
+- Coloque a música primeiro e some os efeitos por último.
+
+- Use como referência de escala o exemplo do reel de Lucas Taguchi em https://www.instagram.com/reel/Dga_dwgv28Z/ com 391 sons colocados pelo código em 84 segundos.
+
+- Faça a locução contar o comercial com uma frase por tempo e não use palavras soltas.
+
+## A mixagem
+
+- Deixe a voz na frente da mixagem.
+
+- Deixe a música cerca de 11 dB abaixo da voz e os efeitos cerca de 8 dB abaixo da voz.
+
+- Confira a mixagem sempre no celular porque é onde as pessoas assistem.
+
+- Grave a voz no celular a um palmo da boca em um cômodo com cortina ou roupas para ter menos eco.
+
+- Corte as pausas pela onda do áudio e não pela legenda automática.
+
+- Busque música na biblioteca do próprio Instagram na hora de postar ou na Pixabay Music.
+
+- Busque efeitos na Pixabay e no Freesound e filtre por CC0 no Freesound.
+
+## Do comercial ao Reels
+
+- Lembre que os comerciais sozinhos são portfólio e que a montagem em volta deles faz o Reels funcionar.
+
+- Monte o Reels com gancho, comerciais, chamada e vinheta.
+
+- Abra com o gancho nos 3 primeiros segundos com você falando com quem assiste sobre a dor dela.
+
+- Coloque o assunto como letreiro ao lado da sua cabeça sem cobrir o rosto.
+
+- Corte seco para os comerciais na batida e coloque um atrás do outro com uma passagem curta entre eles.
+
+- Coloque por cima só a sua voz e a locução de cada marca.
+
+- Use legenda palavra por palavra curta no lado livre do quadro sem escurecer o fundo e sem tampar o rosto nem o produto.
+
+- Feche com uma chamada com uma ação só e uma palavra para comentar.
+
+- Termine com a vinheta da sua marca.
+
+- Não descreva a imagem na sua voz por cima dos comerciais e acrescente o que o olho não vê.
+
+- Conte o que está por trás como cada cena ser um arquivo de texto e os efeitos serem gravações reais.
+
+- Fale curto e corrido e corte as pausas e as repetições para a frase acabar antes da troca de comercial.
+
+## Formato e capa
+
+- Faça o vídeo em 4 por 3 com 1440 por 1080 para ocupar bem o feed.
+
+- Faça os comerciais em 1080 por 1920 desde o primeiro pedido quando for tela cheia.
+
+- Faça a capa em 9 por 16 com todo o texto dentro do miolo 3 por 4 porque só essa parte aparece na grade do perfil.
+
+## O checklist antes de postar
+
+- Confira se o gancho com a dor em uma frase aparece no primeiro segundo.
+
+- Confira se tem um acontecimento físico e não só produto flutuando.
+
+- Confira se produto, logo e telas do app estão iguais aos oficiais e se nenhum logo está cortado.
+
+- Confira se cada letreiro fica pelo menos 1,5 s e se nada aparece nem some de um quadro para o outro.
+
+- Confira se os acontecimentos caem na batida e se cada objeto tem o seu som.
+
+- Confira se a voz está clara no celular com a música por baixo.
+
+- Confira se o comercial termina com o logo e o slogan parados.
+
+- Confira se a legenda do post tem o aviso de spec ad e os créditos dos modelos.
+
+## Comercial de portfólio
+
+- Trate o comercial como spec ad quando você faz por conta própria para mostrar o seu trabalho.
+
+- Poste no seu perfil e no portfólio com o aviso sem relação com as marcas na legenda e com o crédito de cada modelo baixado.
+
+- Não diga que o comercial é oficial e não use para vender produto.
+
+- Tire o comercial do ar se a marca pedir para tirar.
+
+## Conectores disponíveis
+
+- Use `muse.connector_search` para encontrar outros conectores e `muse.skill_search` para encontrar skills relacionadas.
+
+- Se nada aqui servir, procure na web uma API ou um servidor MCP mantido e configure com [Conectores Personalizados e MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), ou crie um conector personalizado.
+
+## Sites
+
+- [Pixabay Music](https://pixabay.com/music/) para música grátis.
+
+- [Pixabay Sound Effects](https://pixabay.com/sound-effects/) para efeitos sonoros grátis.
+
+- [Freesound](https://freesound.org/) para efeitos sonoros com filtro por CC0.
+
+- [CapCut](https://capcut.com/) para montagem, música e legenda.
+
+- [Guia Comerciais em Motion 3D com o Claude](https://tagasai-skills.pages.dev/motion/guia-comerciais-motion-3d.pdf) para o guia original de Lucas Taguchi.
+
+## Alternativas para resultados melhores
+
+- Grave a locução depois da trilha escolhida para a voz cair no ritmo da música.
+
+- Teste o Reels no celular antes de postar porque a capa e a legenda mudam na grade do perfil.
