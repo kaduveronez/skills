@@ -10,6 +10,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 - **Som e Reels de Motion** (`som_e_reels_motion/`) — desenha o som de um comercial em motion 3D e monta o Reels em volta dele, do gancho à vinheta.
 - **Landing Premium sem Sinais de IA** (`landing_premium_sem_sinais_ia/`) — audita uma landing page em busca dos sinais que denunciam design feito por IA e reconstrói ela em 6 passos até ficar premium.
 - **Nota Fiscal de Serviço (NFS-e) pelo Emissor Nacional** (`nota_fiscal_nfse/`) — emite NFS-e pelo Sistema Nacional com o certificado digital A1 da empresa, com prévia e aprovação antes de cada envio, a partir do projeto Minha Nota Fiscal de João Lucas.
+- **Tutorial de IA de Foto para Vídeo** (`tutorial_ai_foto_para_video/`) — transforma fotos de um trabalho real em um tutorial em vídeo para Reels, com Kling 4.0 no modo de quadro inicial e quadro final, encadeando os clipes como um plano único, no estilo de Suneel Singh Basi.
 
 ## Como usar
 
