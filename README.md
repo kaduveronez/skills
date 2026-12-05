@@ -9,6 +9,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 - **Storyboard de Comercial** (`storyboard_comercial/`) — escreve o storyboard de um comercial em 6 quadros e 4 tempos e transforma ele em filme com o pedido-mestre.
 - **Som e Reels de Motion** (`som_e_reels_motion/`) — desenha o som de um comercial em motion 3D e monta o Reels em volta dele, do gancho à vinheta.
 - **Landing Premium sem Sinais de IA** (`landing_premium_sem_sinais_ia/`) — audita uma landing page em busca dos sinais que denunciam design feito por IA e reconstrói ela em 6 passos até ficar premium.
+- **Nota Fiscal de Serviço (NFS-e) pelo Emissor Nacional** (`nota_fiscal_nfse/`) — emite NFS-e pelo Sistema Nacional com o certificado digital A1 da empresa, com prévia e aprovação antes de cada envio, a partir do projeto Minha Nota Fiscal de João Lucas.
 
 ## Como usar
 

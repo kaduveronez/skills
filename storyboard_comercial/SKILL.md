@@ -58,6 +58,20 @@
 
 - Marque o aviso de maiores de 18 anos na tela durante a assinatura quando a marca for de bebida alcoólica.
 
+## Os tempos dos quatro comerciais
+
+- Use estes tempos como referência e adapte ao seu comercial: Nubank 12,8 s, iFood 16,5 s, Mercado Livre 14,5 s e Zé Delivery 14,5 s.
+
+- No Nubank, o gancho vai de 0 a 3,4 s, o acontecimento de 3,4 a 5,0 s, o app de 5,0 a 10,0 s e a assinatura de 10,0 a 12,8 s.
+
+- No iFood, o gancho vai de 0 a 2,8 s, o app de 2,8 a 5,8 s, o acontecimento de 6,0 a 12,2 s e a assinatura de 12,2 a 16,5 s.
+
+- No Mercado Livre, o gancho vai de 0 a 2,8 s, o app de 3,0 a 5,4 s, o acontecimento de 5,4 a 10,6 s e a assinatura de 10,6 a 14,5 s.
+
+- No Zé Delivery, o gancho vai de 0 a 2,8 s, o app de 2,8 a 6,0 s, o acontecimento de 6,0 a 9,8 s e a assinatura de 9,8 a 14,5 s.
+
+- Leia os quadros completos de cada storyboard em references/pedidos-prontos.md da skill comerciais_motion_3d.
+
 ## O storyboard como imagem
 
 - Gere o storyboard como imagem com 8 quadros quando você quiser ver o visual da cena antes de escrever o código.
@@ -83,6 +97,8 @@
 - Peça para nada aparecer nem sumir num quadro só e para o logo e o slogan ficarem parados no fim.
 
 - Peça no final uma lista com o segundo exato de cada acontecimento para colocar os efeitos de som no lugar certo.
+
+- Leia o texto completo do pedido-mestre e a tabela em branco em references/pedidos-prontos.md da skill comerciais_motion_3d.
 
 ## Dirija como diretor
 

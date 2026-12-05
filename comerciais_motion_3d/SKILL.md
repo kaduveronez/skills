@@ -38,6 +38,8 @@
 
 - Colete as referências públicas da marca antes de começar e guarde os prints do app, a foto do produto e o logo em uma pasta de referências.
 
+- Crie uma pasta MEU COMERCIAL com uma subpasta referencias para os prints do app, a foto do produto e o logo da marca.
+
 - Tire a cor das peças oficiais com conta gotas em um print e tire as telas dos prints da loja de apps.
 
 - Tire o slogan da campanha do ano da marca e não invente um slogan novo.
@@ -47,6 +49,8 @@
 - Monte o mundo da marca antes de qualquer objeto.
 
 - Use fundo de cor chapada oficial e fosca e não use degradê, brilho ou vinheta escura.
+
+- Use as cores oficiais destes comerciais como referência: Nubank roxo #820AD1 e creme #F4E2C0, iFood vermelho #D90036, Mercado Livre amarelo #FDE400 e azul #2D3277, Zé Delivery amarelo #F7C600 e preto.
 
 - Some um grão fino de acabamento como papel ou plástico fosco.
 
@@ -85,6 +89,16 @@
 - Peça a assinatura em sétimo com o logo e o slogan parados no fim.
 
 - Peça a exportação do MP4 em oitavo com gravação quadro a quadro e desfoque de movimento.
+
+## Os pedidos prontos
+
+- Use os 8 pedidos prontos em references/pedidos-prontos.md e cole um por vez no Claude, sempre na mesma conversa.
+
+- Troque o que está entre colchetes pela sua marca e não pule a ordem da base ao MP4.
+
+- Depois do pedido 4, use o pedido-mestre do mesmo arquivo para transformar o storyboard inteiro em filme.
+
+- Leia o detalhe completo em references/pedidos-prontos.md.
 
 ## O produto herói
 
@@ -207,6 +221,8 @@
 - [Mediabunny](https://mediabunny.dev/) para montar o MP4 dentro do navegador.
 
 - [Sketchfab](https://sketchfab.com/) para modelos 3D escaneados com licença CC BY.
+
+- [Poly Haven](https://polyhaven.com/) para luzes de ambiente (HDRI) e texturas grátis.
 
 - [Google Fonts](https://fonts.google.com/) para fontes grátis parecidas com as das marcas.
 

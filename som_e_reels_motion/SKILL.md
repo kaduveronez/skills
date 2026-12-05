@@ -62,6 +62,8 @@
 
 - Corte seco para os comerciais na batida e coloque um atrás do outro com uma passagem curta entre eles.
 
+- Use como referência a montagem de 64 segundos do vídeo do guia: gancho aos 0 s, Nubank aos 5,9 s, iFood aos 17,7 s, Mercado Livre aos 31,5 s, Zé aos 43,2 s, chamada aos 55,1 s e vinheta aos 60,3 s.
+
 - Coloque por cima só a sua voz e a locução de cada marca.
 
 - Use legenda palavra por palavra curta no lado livre do quadro sem escurecer o fundo e sem tampar o rosto nem o produto.
