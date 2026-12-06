@@ -1,0 +1,5 @@
+name: "governanca_agente_autonomo"
+title: "Governança de Agente Autônomo em Operações de Negócio"
+description: "Desenha as regras de controle de um agente autônomo em operações de negócio em modo de teste: ciclo curto, entrada só com vantagem mínima, teto por operação, troca de estratégia, auditoria e interrupção automática."
+category: "Work and knowledge"
+include_in_prompt: false
