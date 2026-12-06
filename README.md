@@ -13,6 +13,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 - **Tutorial de IA de Foto para Vídeo** (`tutorial_ai_foto_para_video/`) — transforma fotos de um trabalho real em um tutorial em vídeo para Reels, com Kling 4.0 no modo de quadro inicial e quadro final, encadeando os clipes como um plano único, no estilo de Suneel Singh Basi.
 - **Governança de Agente Autônomo em Operações de Negócio** (`governanca_agente_autonomo/`) — desenha as regras de controle de um agente autônomo em modo de teste, com ciclo curto, teto por operação, auditoria e interrupção automática, a partir da estrutura de governança do guia de Fabiano Carvalho.
 - **Pagamentos x402 por Agentes** (`pagamentos_x402_agentes/`) — cobra e paga por APIs com o protocolo x402, com o agente pagando por chamada em USDC na rede Base, testável em rede de teste, a partir do guia de Fabiano Carvalho.
+- **Plugin do Codex no Claude Code** (`plugin_codex_claude_code/`) — instala o plugin oficial do Codex dentro do Claude Code e usa a revisão adversarial dele antes do deploy, com os 8 comandos e o portão de revisão, a partir do guia de Fabiano Carvalho.
 
 ## Como usar
 

@@ -1,0 +1,5 @@
+name: "plugin_codex_claude_code"
+title: "Plugin do Codex no Claude Code"
+description: "Instala o plugin oficial do Codex dentro do Claude Code e usa a revisão adversarial dele antes do deploy, com os 8 comandos, o resgate de tarefas e o portão de revisão — sempre com uma pessoa decidindo o deploy."
+category: "Work and knowledge"
+include_in_prompt: false
