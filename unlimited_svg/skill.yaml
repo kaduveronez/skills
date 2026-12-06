@@ -1,0 +1,5 @@
+name: "unlimited_svg"
+title: "Qualquer Imagem vira SVG — Unlimited-SVG da Baidu"
+description: "Redesenha qualquer imagem como um SVG estruturado e editável, localmente, com o modelo multimodal Unlimited-SVG da Baidu (ERNIE): instalação e inferência com Transformers e vLLM, preparo da imagem em canvas 2048×2048 e temperatura por tipo de imagem, a partir do modelo no Hugging Face."
+category: "Work and knowledge"
+include_in_prompt: false
