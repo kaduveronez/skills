@@ -1,0 +1,5 @@
+name: "liquid_software"
+title: "Liquid Software — quando o usuário muda o app sozinho"
+description: "Desenha os limites de um campo de melhorias em linguagem comum dentro de um app, em que um agente de IA implementa, testa, publica e relata a mudança — definindo o que pode mudar, o que fica travado, como desfazer e quem aprova, a partir do artigo de Leandro Rezende."
+category: "Work and knowledge"
+include_in_prompt: false
