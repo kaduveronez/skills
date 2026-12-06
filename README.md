@@ -5,7 +5,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 ## Skills
 
 - **Onboarding e Paywall que Convertem** (`onboarding_paywall_playbook/`) — desenha ou diagnostica o funil de onboarding e paywall de um app de consumo que vende o resultado antes do preço, com o playbook do Cal AI e o caso Enxovaly.
-- **Comerciais em Motion 3D com Código** (`comerciais_motion_3d/`) — cria comerciais em motion 3D em um único arquivo HTML com three.js, do storyboard ao MP4, sem Blender e sem IA de vídeo, com o guia de Lucas Taguchi e o método Motion 100 por cento.
+- **Comerciais em Motion 3D com Código** (`comerciais_motion_3d/`) — cria comerciais em motion 3D em um único arquivo HTML com three.js, do storyboard ao MP4, sem Blender e sem IA de vídeo, com o guia de Lucas Taguchi e o método Motion 100 por cento. Inclui também o caso do comercial da Havaianas gerado 100 por cento com o Claude a partir de fotos do produto.
 - **Storyboard de Comercial** (`storyboard_comercial/`) — escreve o storyboard de um comercial em 6 quadros e 4 tempos e transforma ele em filme com o pedido-mestre.
 - **Som e Reels de Motion** (`som_e_reels_motion/`) — desenha o som de um comercial em motion 3D e monta o Reels em volta dele, do gancho à vinheta.
 - **Landing Premium sem Sinais de IA** (`landing_premium_sem_sinais_ia/`) — audita uma landing page em busca dos sinais que denunciam design feito por IA e reconstrói ela em 6 passos até ficar premium. Agora inclui como referência a skill Frontend Design da Anthropic e as 5 ferramentas do guia de Igor Henrique (Astryx, Hallmark, 21st Dev MCP, Hairline e Unslop), com instalação e ordem de uso.
@@ -26,6 +26,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 - **4 Agentes de IA no Claude para o Negócio** (`agentes_claude_negocios/`) — monta 4 agentes de IA no Claude, do mais simples ao mais avançado: estrategista de conteúdo, assistente executivo de e-mail, prospecção diária de leads e suporte 24/7 num VPS, com aprovação humana e governança, a partir do vídeo de Charlie compartilhado por Paulo Ary.
 - **Anúncios com Foto no ChatGPT — comandos de Black Friday** (`anuncios_imagem_chatgpt/`) — transforma a foto de um produto, prato, roupa ou serviço num anúncio de campanha com o ChatGPT, com o método em 3 passos e 60 comandos em 6 grupos, a partir do PDF de Paulo Ary.
 - **Trilha de Cursos Gratuitos de IA com Certificado** (`trilha_cursos_ia_gratuitos/`) — trilha de estudo com 10 cursos gratuitos de IA com certificado, do zero ao aplicado, na ordem certa: base com Google, Bradesco e Microsoft, fundamentos com Helsinque, IBM e Cisco, aplicação com AWS, HubSpot e Salesforce, e prática com o Claude Code, a partir da curadoria de Nikolas Sasso. Inclui o prompt bônus para montar um plano de postagem no LinkedIn e o registro da conferência dos links dos provedores.
+- **LinkedIn Ads: Quando Vale e Como Estruturar** (`linkedin_ads/`) — decide se vale anunciar no LinkedIn Ads e monta a estrutura de conjuntos, campanhas e anúncios, com objetivos e públicos quentes e frios, a partir do resumo da Live #110 de Pedro Sobral. Conteúdo de 2020: confirme formatos e valores na documentação atual do LinkedIn Ads.
 - **Qualquer Imagem vira SVG — Unlimited-SVG da Baidu** (`unlimited_svg/`) — redesenha qualquer imagem como um SVG estruturado e editável, localmente, com o modelo multimodal Unlimited-SVG da Baidu (ERNIE): instalação e inferência com Transformers e vLLM, preparo da imagem em canvas 2048×2048 e temperatura por tipo de imagem, a partir do modelo no Hugging Face.
 
 ## Como usar
@@ -35,3 +36,4 @@ Cada skill vive na sua própria pasta, com um `SKILL.md` e um `skill.yaml`. Leia
 ## Licença
 
 MIT — veja o arquivo `LICENSE`.
+
