@@ -1,0 +1,5 @@
+name: "pixel_agents_vscode"
+title: "Pixel Agents no VSCode — agentes do Claude Code como personagens de pixel art"
+description: "Instala a extensão gratuita Pixel Agents no VSCode e acompanha os agentes do Claude Code como personagens animados de pixel art num escritório virtual, com layout personalizável, sons de notificação e visualização de sub-agentes."
+category: "Work and knowledge"
+include_in_prompt: false
