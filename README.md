@@ -17,6 +17,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 - **Web Design Guidelines — Auditoria de Interface** (`web_design_guidelines/`) — revisa código de UI contra as Web Interface Guidelines, com acessibilidade, usabilidade e boas práticas e achados no formato arquivo:linha, a partir da skill de Vercel Labs.
 - **Plugin do Codex no Claude Code** (`plugin_codex_claude_code/`) — instala o plugin oficial do Codex dentro do Claude Code e usa a revisão adversarial dele antes do deploy, com os 8 comandos e o portão de revisão, a partir do guia de Fabiano Carvalho.
 - **Liquid Software — quando o usuário muda o app sozinho** (`liquid_software/`) — desenha os limites de um campo de melhorias em linguagem comum dentro de um app, em que um agente de IA implementa, testa, publica e relata a mudança, a partir do artigo de Leandro Rezende.
+- **Segurança no Claude Code — Claude Security** (`seguranca_claude_code/`) — instala o plugin oficial Claude Security no Claude Code e escaneia as mudanças do branch e a base inteira em busca de vulnerabilidades, com relatório por achado e patches revisados pelos 3 selos, sem aplicar ou commitar nada sem revisão, a partir do guia de Edu Cavalcanti.
 
 ## Como usar
 
