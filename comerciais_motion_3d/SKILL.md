@@ -8,7 +8,11 @@
 
 - Use esta skill para qualquer marca ou nicho e adapte cores, produto, telas e slogan às referências oficiais da marca.
 
-- Não use esta skill para filmar um comercial com câmera real ou para gerar vídeo com IA de vídeo.
+- Use esta skill quando o usuário quiser um comercial rápido gerado por IA com o Claude a partir de fotos do produto — veja a seção "Comercial 100 por cento com Claude a partir de fotos do produto".
+
+- Não use esta skill para filmar um comercial com câmera real.
+
+- Para gerar o vídeo com IA, use só o fluxo do Claude a partir de fotos do produto descrito nesta skill e não um gerador de vídeo genérico.
 
 ## O segredo do método
 
@@ -195,6 +199,26 @@
 - Coloque a música primeiro e some os efeitos por último travados à animação e no quadro exato em que a coisa acontece na tela.
 
 - Leia o detalhe completo em references/motion-100-por-cento.md e o reel original em https://www.instagram.com/reel/Dga_dwgv28Z/
+
+## Comercial 100 por cento com Claude a partir de fotos do produto (caso Havaianas)
+
+- Use este fluxo quando o objetivo for um comercial rápido gerado por IA a partir de fotos reais do produto, sem o controle quadro a quadro do método com código.
+
+- Abra claude.ai/new e anexe várias fotos do produto oficial.
+
+- Escreva um pedido solto em linguagem comum, como fez o criador no caso Havaianas: "manda ver aí meu patrão".
+
+- Deixe o Claude passar pelas etapas de produção: briefing, roteiro e narração, tratamento de voz, animação e mixagem.
+
+- O resultado é um anúncio animado com as cores do produto, frases de benefício e o slogan oficial no fim — no caso Havaianas, chinelos amarelo, rosa e azul, frases como "leve que você nem sente no pé" e "uma cor pra cada dia", fechando com "Havaianas. Todo mundo usa."
+
+- Confira cada frase de benefício e o slogan nas referências oficiais da marca antes de publicar, porque a IA pode inventar um detalhe do produto.
+
+- Use este fluxo para um spec ad rápido e o método com código quando precisar de controle exato de câmera, tempo e letreiro.
+
+- Diga que o comercial é um spec ad e não um anúncio oficial da marca.
+
+- Veja o reel original em https://www.instagram.com/reel/DgX0js6RgUs/ (Leandro Silva, 30 nov 2026).
 
 ## Apresente o resultado
 
