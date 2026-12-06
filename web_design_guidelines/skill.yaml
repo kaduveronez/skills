@@ -1,0 +1,5 @@
+name: "web_design_guidelines"
+title: "Web Design Guidelines — Auditoria de Interface"
+description: "Revisa código de UI contra as Web Interface Guidelines: acessibilidade, usabilidade e boas práticas, com achados no formato arquivo:linha."
+category: "Work and knowledge"
+include_in_prompt: false

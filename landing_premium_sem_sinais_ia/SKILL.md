@@ -20,6 +20,14 @@
 
 - Faça uma ideia forte por página e deixe ela comandar o layout, a tipografia e o movimento.
 
+## A direção de design (Frontend Design, Anthropic)
+
+- Antes da auditoria, leia a referência completa da skill Frontend Design da Anthropic em references/frontend-design.md e aplique o fluxo dela: primeiro identifique o assunto, o público e o trabalho principal da página, depois escolha uma direção de design deliberada (paleta de 4 a 6 cores nomeadas, uma ou duas famílias tipográficas, um conceito de layout) e só então codifique.
+
+- Compare o plano com os cinco visuais padrão que a IA sempre produz (creme com serifa e terracota, quase-preto com verde ácido, layout de jornal, kit de cartões arredondados idênticos, cromo de template) e revise qualquer parte que for padrão em vez de escolha, a não ser que o briefing peça.
+
+- Use as regras de tipografia, estrutura e movimento da referência como complemento da auditoria dos 20 sinais: as duas listas se reforçam, não se substituem.
+
 ## A auditoria dos 20 sinais
 
 - Audite a página antes de mudar qualquer pixel e liste cada sinal com o lugar exato onde ele vive.
