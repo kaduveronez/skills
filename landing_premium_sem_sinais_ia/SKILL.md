@@ -66,15 +66,19 @@
 
 - Use as ferramentas certas para cada parte do trabalho e não peça ao Claude para inventar componentes.
 
-- Use Astryx para montar as telas com os componentes do design system da Meta em https://github.com/meta/astryx
+- Leia o detalhe de cada ferramenta, com instalação, quando usar e teste, em references/ferramentas-claude.md, a partir do guia de Igor Henrique (@igao.ia), com comandos e links conferidos na documentação oficial de cada projeto.
 
-- Use Hallmark para construir em um dos 50 temas e tirar a cara genérica de vibe coding em https://github.com/Nutlope/hallmark
+- Siga a ordem de uso: se a página já existe e parece feita por IA, comece pelo Unslop; se ela ainda não existe, comece pelo Hallmark ou pelo Astryx; busque o componente que falta no 21st Dev MCP antes de pedir para o Claude inventar um; use o Hairline para um único momento memorável por página; feche com a auditoria dos 20 sinais e a checagem do Hallmark antes de entregar.
 
-- Use 21st Dev MCP para buscar componentes prontos em um catálogo com mais de 10 mil itens em https://21st.dev/mcp
+- Use o Astryx para montar as telas com os componentes do design system da Meta, com mais de 150 componentes, 52 templates e 7 temas, em https://github.com/meta/astryx
 
-- Use Hairline para animações de linhas limpas que reagem ao cursor em https://github.com/lucasmarkes/hairline
+- Use o Hallmark para construir do zero em um dos 50 temas e tirar a cara genérica de vibe coding, com as travas de piso, reflexo e acabamento, em https://github.com/Nutlope/hallmark
 
-- Use Unslop para auditar a tela e refazer ela em 9 etapas em https://github.com/heydamir/unslop
+- Use o 21st Dev MCP para buscar componentes prontos em um catálogo com mais de 10 mil itens, com a chave gratuita em https://21st.dev/mcp — a busca é gratuita, a geração por IA só aparece com o acesso de IA liberado na conta.
+
+- Use o Hairline para uma figura isométrica de linhas que reage ao cursor, uma só por página, em https://github.com/lucasmarkes/hairline
+
+- Use o Unslop para auditar a tela e refazer ela em 9 passadas, sempre nesta ordem: espaçamento, cor, ícones, texto, tipografia, layout, detalhes, visuais e movimento, em https://github.com/heydamir/unslop
 
 - Combine as ferramentas porque juntas elas cobrem o trabalho de um designer da base ao acabamento.
 
