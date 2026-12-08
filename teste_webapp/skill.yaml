@@ -1,0 +1,5 @@
+name: "teste_webapp"
+title: "Teste de Web App com Playwright"
+description: "Testa aplicações web locais com Playwright em Python: verifica o frontend, debuga a UI, captura screenshots e lê logs do navegador, com o padrão reconhecimento-depois-ação, a partir da skill webapp-testing da Anthropic."
+category: "Work and knowledge"
+include_in_prompt: false

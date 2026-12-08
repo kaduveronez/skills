@@ -1,0 +1,5 @@
+name: "apresentacoes_pptx"
+title: "Apresentações em PowerPoint (.pptx)"
+description: "Cria, lê, edita e audita apresentações .pptx/.potx: decks estruturados com pptxgenjs, edição de templates por XML e QA obrigatório de conteúdo, arquivo e visual, a partir da skill pptx da Anthropic."
+category: "Work and knowledge"
+include_in_prompt: false

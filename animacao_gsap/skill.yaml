@@ -1,0 +1,5 @@
+name: "animacao_gsap"
+title: "Animação na Web com GSAP"
+description: "Anima interfaces na web com o GSAP: API central, timelines, ScrollTrigger, plugins e React, com o padrão canônico e as regras de performance, a partir das skills oficiais greensock/gsap-skills."
+category: "Work and knowledge"
+include_in_prompt: false

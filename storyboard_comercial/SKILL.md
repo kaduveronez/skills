@@ -84,6 +84,14 @@
 
 - Leia o detalhe completo em references/motion-100-por-cento.md da skill comerciais_motion_3d e o reel original em https://www.instagram.com/reel/Dga_dwgv28Z/
 
+## O storyboard de motion antes de animar
+
+- Planeje os motion graphics como um storyboard de quadros estáticos revisáveis antes de animar qualquer coisa — método da skill storyboard, de matt-j-penny (https://github.com/matt-j-penny/storyboard, licença não informada no repositório).
+- Gere um quadro parado por cena ou motion e revise com o usuário antes de animar: cada quadro recebe Aceitar, Revisar ou Nova ideia.
+- Só anime depois que todos os quadros forem aceitos — um erro no quadro parado vira erro em todas as cenas animadas.
+- Use este método quando o comercial tiver motions que ainda não existem: ele trava o visual antes do código, do mesmo jeito que os 6 quadros travam o comercial antes do pedido mestre.
+- Combine com a skill `video_editor_method` quando os motions forem para um vídeo editado, e com `cinematic_skills` (shot-director) quando precisar dirigir os movimentos de câmera de cada quadro.
+
 ## O pedido mestre
 
 - Use o pedido mestre só depois dos pedidos 1 a 4 prontos com base, mundo, produto e app.

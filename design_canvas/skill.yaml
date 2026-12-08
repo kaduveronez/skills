@@ -1,0 +1,5 @@
+name: "design_canvas"
+title: "Design em Canvas — arte visual em PNG e PDF"
+description: "Cria arte visual estática em PNG e PDF: primeiro uma filosofia de design, depois a expressão no canvas com texto mínimo, margens e refinamento de museu, a partir da skill canvas-design da Anthropic."
+category: "Work and knowledge"
+include_in_prompt: false
