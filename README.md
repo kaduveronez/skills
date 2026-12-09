@@ -44,6 +44,7 @@ Skills de agente de IA criadas com o Muse, todas em português.
 - **Apresentações em PowerPoint (.pptx)** (`apresentacoes_pptx/`) — cria, lê, edita e audita apresentações .pptx/.potx: decks estruturados com pptxgenjs, edição de templates por XML e QA obrigatório de conteúdo, arquivo e visual, a partir da skill pptx da Anthropic.
 - **Teste de Web App com Playwright** (`teste_webapp/`) — testa aplicações web locais com Playwright em Python: verifica o frontend, debuga a UI, captura screenshots e lê logs do navegador, com o padrão reconhecimento-depois-ação, a partir da skill webapp-testing da Anthropic.
 - **Marketing para Agentes de IA** (`marketing_para_agentes/`) — executa marketing com agentes de IA: contexto de produto como fundação e 52 sub-skills de CRO, copy, SEO, anúncios, analytics e crescimento, a partir da coleção marketingskills de Corey Haines.
+- **Princípios de UX e Animação — 58 regras com números** (`principios_ux_animacao/`) — constrói ou revisa interfaces com 58 princípios de UX e animação em 3 partes (motion de UI, princípios de UI e mais princípios de UI), cada um com tempos, easings e medidas para aplicar direto, a partir das skills de Ken (kenisbuilding.com/resources).
 
 ## Como usar
 
