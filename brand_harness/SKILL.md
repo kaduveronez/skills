@@ -1,3 +1,8 @@
+---
+name: brand-harness
+description: "Transforma o manual de marca em PDF num sistema operacional da marca que agentes de IA conseguem seguir: tokens (DTCG), componentes aprovados, voz, estratégia e julgamento, fluxos, validadores em três níveis, entrega por MCP e registro de procedência (C2PA), com os limites honestos do que ainda não está resolvido."
+---
+
 # Brand Harness — do manual de marca em PDF ao sistema de marca vivo
 
 ## Quando usar

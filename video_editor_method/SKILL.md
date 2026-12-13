@@ -1,3 +1,8 @@
+---
+name: video-editor-method
+description: "Edita qualquer vídeo conversando com a IA em português no Antigravity: cortes, motion graphics, som e revisão visual no HyperFrames, 100% local e gratuito com FFmpeg, faster-whisper e HyperFrames, com identidade do canal travada e revisão humana obrigatória, a partir do método de Guilherme Lazarotto."
+---
+
 # Edição de Vídeo com IA no Antigravity + HyperFrames
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: teste-webapp
+description: "Testa aplicações web locais com Playwright em Python: verifica o frontend, debuga a UI, captura screenshots e lê logs do navegador, com o padrão reconhecimento-depois-ação, a partir da skill webapp-testing da Anthropic."
+---
+
 # Teste de Web App com Playwright
 
 ## Quando usar

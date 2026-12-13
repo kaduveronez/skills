@@ -1,3 +1,8 @@
+---
+name: motion-design
+description: "Aplica os princípios universais de motion design a animações de interface: 3 pilares, checklist em 8 passos, tabelas de duração e easing e os 12 princípios da Disney adaptados para UI, a partir da skill da LottieFiles."
+---
+
 # Motion Design — princípios universais de animação
 
 ## Quando usar

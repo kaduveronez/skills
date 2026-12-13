@@ -1,3 +1,8 @@
+---
+name: liquid-software
+description: "Desenha os limites de um campo de melhorias em linguagem comum dentro de um app, em que um agente de IA implementa, testa, publica e relata a mudança — definindo o que pode mudar, o que fica travado, como desfazer e quem aprova, a partir do artigo de Leandro Rezende."
+---
+
 # Liquid Software — quando o usuário muda o app sozinho
 
 ## Quando usar

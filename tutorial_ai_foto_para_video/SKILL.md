@@ -1,3 +1,8 @@
+---
+name: tutorial-ai-foto-para-video
+description: "Transforma fotos de um trabalho real em um tutorial em vídeo para Reels, com Kling 4.0 no modo de quadro inicial e quadro final, encadeando os clipes como um plano único — no estilo de Suneel Singh Basi."
+---
+
 # Tutorial de IA de Foto para Vídeo
 
 ## Quando usar

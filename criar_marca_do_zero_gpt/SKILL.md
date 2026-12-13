@@ -1,3 +1,8 @@
+---
+name: criar-marca-do-zero-gpt
+description: "Cria a identidade visual completa de uma marca do zero com o ChatGPT: logo principal, brandkit, variações de logo, paleta de cores, mockups, home do site, feed do Instagram, post promocional, stickers e embalagem, em 10 prompts com campos a preencher."
+---
+
 # Criando uma marca do zero com GPT
 
 ## Quando usar

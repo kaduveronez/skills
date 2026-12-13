@@ -1,3 +1,8 @@
+---
+name: agentes-claude-negocios
+description: "Monta 4 agentes de IA no Claude, do mais simples ao mais avançado: estrategista de conteúdo, assistente executivo de e-mail, prospecção diária de leads e suporte 24/7 num VPS, cada um com rotina, aprovação humana e governança, a partir do vídeo de Charlie compartilhado por Paulo Ary."
+---
+
 # 4 Agentes de IA no Claude para o Negócio
 
 ## Quando usar

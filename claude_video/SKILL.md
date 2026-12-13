@@ -1,3 +1,8 @@
+---
+name: claude-video
+description: "Deixa a IA assistir a qualquer vídeo — URL ou arquivo local — e responder sobre ele com frames e transcrição com timestamps: analisa brutos, gameplays, vlogs e referências e revisa o render, com motor Gemini ou local, a partir da skill watch de bradautomates."
+---
+
 # Claude assiste vídeos — skill /watch (claude-video)
 
 ## Quando usar

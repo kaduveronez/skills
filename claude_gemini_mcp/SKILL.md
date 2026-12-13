@@ -1,3 +1,8 @@
+---
+name: claude-gemini-mcp
+description: "Conecta o Claude Code ao Gemini pelo servidor MCP gemini-mcp (RLabs Inc, MIT): gera imagens com o Nano Banana Pro, analisa vídeos públicos do YouTube e narra roteiros com 30 vozes, tudo em português numa conversa só."
+---
+
 # Claude com Gemini (MCP)
 
 ## Quando usar

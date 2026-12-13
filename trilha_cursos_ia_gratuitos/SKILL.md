@@ -1,3 +1,8 @@
+---
+name: trilha-cursos-ia-gratuitos
+description: "Trilha de estudo com 10 cursos gratuitos de IA com certificado, do zero ao aplicado, na ordem certa: base com Google, Bradesco e Microsoft, fundamentos com Helsinque, IBM e Cisco, aplicação com AWS, HubSpot e Salesforce, e prática com o Claude Code — a partir da curadoria de Nikolas Sasso."
+---
+
 # Trilha de Cursos Gratuitos de IA com Certificado
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: seguranca-claude-code
+description: "Instala o plugin oficial Claude Security no Claude Code e escaneia as mudanças do branch e a base inteira em busca de vulnerabilidades, com relatório por achado e patches revisados pelos 3 selos — nada é aplicado ou commitado sem revisão."
+---
+
 # Segurança no Claude Code — Claude Security
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: anuncios-imagem-chatgpt
+description: "Transforma a foto de um produto, prato, roupa ou serviço num anúncio de campanha com o ChatGPT: método em 3 passos com o texto de ouro e 60 comandos em 6 grupos (delivery, roupa, serviço, produto, oferta e ajuste), a partir do PDF de Paulo Ary."
+---
+
 # Anúncios com Foto no ChatGPT — comandos de Black Friday
 
 ## Quando usar

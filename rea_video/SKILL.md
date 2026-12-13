@@ -1,3 +1,8 @@
+---
+name: rea-video
+description: "Descobre como qualquer vídeo foi feito — filmado, gerado por IA ou feito em código — plano a plano, e entrega o relatório e o plano de remake em VIDEO.md, com evidências medidas e prompt de engenharia reversa por shot, a partir do rea-video de JuneYaooo."
+---
+
 # Engenharia Reversa de Vídeo — rea-video
 
 ## Quando usar

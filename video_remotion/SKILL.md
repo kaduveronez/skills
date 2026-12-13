@@ -1,3 +1,8 @@
+---
+name: video-remotion
+description: "Cria vídeos por código com React usando o Remotion: composições, animações, mapas, legendas e renderização, com prévia no Studio, a partir da coleção remotion-dev/skills."
+---
+
 # Vídeo por Código com Remotion
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: marketing-para-agentes
+description: "Executa marketing com agentes de IA: contexto de produto como fundação e 52 sub-skills de CRO, copy, SEO, anúncios, analytics e crescimento, a partir da coleção marketingskills de Corey Haines."
+---
+
 # Marketing para Agentes de IA
 
 ## Quando usar

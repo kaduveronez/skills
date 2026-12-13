@@ -48,7 +48,16 @@ Skills de agente de IA criadas com o Muse, todas em português.
 
 ## Como usar
 
-Cada skill vive na sua própria pasta, com um `SKILL.md` e um `skill.yaml`. Leia o `SKILL.md` da skill que você quer usar e siga as instruções dele.
+Este repositório é um marketplace de plugins do Claude Code. Adicione o marketplace e instale os grupos que quiser:
+
+```
+/plugin marketplace add kaduveronez/skills
+/plugin install design-ux@kadu-skills
+```
+
+Grupos disponíveis: `design-ux`, `motion-video`, `edicao-video`, `dev-agentes`, `negocios-marketing` e `marca-conteudo`.
+
+Cada skill também vive na sua própria pasta, com um `SKILL.md` e um `skill.yaml`. Para usar manualmente, leia o `SKILL.md` da skill que você quer usar e siga as instruções dele.
 
 ## Licença
 

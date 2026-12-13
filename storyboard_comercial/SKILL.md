@@ -1,3 +1,8 @@
+---
+name: storyboard-comercial
+description: "Escreve o storyboard de um comercial em 6 quadros e 4 tempos e transforma ele em filme com o pedido-mestre."
+---
+
 # Storyboard de Comercial
 
 ## Quando usar

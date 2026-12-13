@@ -1,3 +1,8 @@
+---
+name: arte-algoritmica
+description: "Cria arte generativa com código: primeiro uma filosofia algorítmica, depois a expressão em p5.js com seed, parâmetros e artefato interativo, a partir da skill algorithmic-art da Anthropic."
+---
+
 # Arte Algorítmica com p5.js
 
 ## Quando usar

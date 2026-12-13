@@ -1,3 +1,8 @@
+---
+name: linkedin-ads
+description: "Decide se vale anunciar no LinkedIn Ads e monta a estrutura de conjuntos, campanhas e anúncios com objetivos e públicos quentes e frios, a partir do resumo da Live #110 de Pedro Sobral."
+---
+
 # LinkedIn Ads: Quando Vale e Como Estruturar
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: som-e-reels-motion
+description: "Desenha o som de um comercial em motion 3D e monta o Reels em volta dele, do gancho à vinheta."
+---
+
 # Som e Reels de Motion
 
 ## Quando usar

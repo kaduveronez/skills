@@ -1,3 +1,8 @@
+---
+name: anatomia-interativa
+description: "Explica como algo funciona com uma máquina isométrica viva e interativa: o objeto é a explicação, com peças, números verdadeiros e leitura ao vivo, a partir da skill Anatomy de Ryan."
+---
+
 # Figuras Interativas — Anatomy
 
 ## Quando usar

@@ -1,0 +1,124 @@
+{
+  "name": "kadu-skills",
+  "owner": {
+    "name": "Kadu Veronez"
+  },
+  "metadata": {
+    "description": "Skills de agente de IA em português, criadas com o Muse: design e UX, motion e vídeo, edição de vídeo, desenvolvimento e agentes, negócios e marketing, marca e conteúdo.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "design-ux",
+      "description": "Design e UX: princípios de UX e animação, UI/UX Pro Max, auditoria de interface, landing premium sem sinais de IA, design em canvas e arte algorítmica.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kadu Veronez"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./principios_ux_animacao",
+        "./ui_ux_pro_max",
+        "./web_design_guidelines",
+        "./landing_premium_sem_sinais_ia",
+        "./design_canvas",
+        "./arte_algoritmica"
+      ]
+    },
+    {
+      "name": "motion-video",
+      "description": "Motion e vídeo por código: comerciais 3D, storyboard, som e Reels, princípios de motion, GSAP, Blender, three.js, Remotion, tutorial foto-para-vídeo e figuras interativas.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kadu Veronez"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./comerciais_motion_3d",
+        "./storyboard_comercial",
+        "./som_e_reels_motion",
+        "./motion_design",
+        "./animacao_gsap",
+        "./animacao_3d_blender",
+        "./threejs_skills",
+        "./video_remotion",
+        "./tutorial_ai_foto_para_video",
+        "./anatomia_interativa"
+      ]
+    },
+    {
+      "name": "edicao-video",
+      "description": "Edição e direção de vídeo com IA: método Antigravity + HyperFrames, skill /watch, direção cinematográfica e engenharia reversa de vídeo.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kadu Veronez"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./video_editor_method",
+        "./claude_video",
+        "./cinematic_skills",
+        "./rea_video"
+      ]
+    },
+    {
+      "name": "dev-agentes",
+      "description": "Desenvolvimento e agentes: Codex e Gemini no Claude Code, segurança, governança de agente autônomo, pagamentos x402, Pixel Agents, teste de web app e liquid software.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kadu Veronez"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./plugin_codex_claude_code",
+        "./claude_gemini_mcp",
+        "./seguranca_claude_code",
+        "./governanca_agente_autonomo",
+        "./pagamentos_x402_agentes",
+        "./pixel_agents_vscode",
+        "./teste_webapp",
+        "./liquid_software"
+      ]
+    },
+    {
+      "name": "negocios-marketing",
+      "description": "Negócios e marketing: agentes de IA para o negócio, anúncios com ChatGPT, LinkedIn Ads, marketing para agentes, onboarding e paywall e nota fiscal NFS-e.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kadu Veronez"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./agentes_claude_negocios",
+        "./anuncios_imagem_chatgpt",
+        "./linkedin_ads",
+        "./marketing_para_agentes",
+        "./onboarding_paywall_playbook",
+        "./nota_fiscal_nfse"
+      ]
+    },
+    {
+      "name": "marca-conteudo",
+      "description": "Marca e conteúdo: brand harness, marca do zero com GPT, apresentações em PowerPoint, imagem para vetor e SVG e trilha de cursos gratuitos de IA.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kadu Veronez"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./brand_harness",
+        "./criar_marca_do_zero_gpt",
+        "./apresentacoes_pptx",
+        "./imagem_para_vetor",
+        "./unlimited_svg",
+        "./trilha_cursos_ia_gratuitos"
+      ]
+    }
+  ]
+}

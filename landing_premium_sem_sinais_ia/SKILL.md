@@ -1,3 +1,8 @@
+---
+name: landing-premium-sem-sinais-ia
+description: "Audita uma landing page em busca dos sinais que denunciam design feito por IA e reconstrói ela em 6 passos até ficar premium."
+---
+
 # Landing Premium sem Sinais de IA
 
 ## Quando usar

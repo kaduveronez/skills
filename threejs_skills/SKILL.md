@@ -1,3 +1,8 @@
+---
+name: threejs-skills
+description: "Dá ao agente conhecimento atual e verificado de three.js r186 para criar elementos e gráficos 3D dentro do HyperFrames sem cair em API desatualizada: 13 sub-skills de fundamentos a React Three Fiber, com exemplos que rodam e lista de erros comuns, a partir do threejs-skills de CloudAI-X."
+---
+
 # Gráficos 3D com Three.js — threejs-skills
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: animacao-3d-blender
+description: "Cria o pipeline 3D completo no Blender 5.2+: modelagem, UV, PBR, rigging, animação, render e exportação para jogos e web, com as regras da API 5.x, a partir da coleção EL4CTEO/blender-skills."
+---
+
 # Animação 3D no Blender
 
 ## Quando usar

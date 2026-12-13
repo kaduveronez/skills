@@ -1,3 +1,8 @@
+---
+name: imagem-para-vetor
+description: "Transforma qualquer imagem em vetor editável em SVG por 4 caminhos — Unlimited-SVG da Baidu, VTracer, Claude e OpenVector — com recomendação por objetivo, revisão antes de entregar e solução de problemas, a partir do Guia VETOR de Jonathan Lopes."
+---
+
 # Qualquer Imagem vira Vetor Editável
 
 ## Quando usar

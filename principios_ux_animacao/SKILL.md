@@ -1,3 +1,8 @@
+---
+name: principios-ux-animacao
+description: "Constrói ou revisa interfaces com 58 princípios de UX e animação em 3 partes (motion de UI, princípios de UI e mais princípios de UI), cada um com tempos, easings e medidas para aplicar direto, a partir das skills de Ken (kenisbuilding.com/resources)."
+---
+
 # Princípios de UX e Animação — 58 regras com números
 
 > Fonte: "58 principles of UX & animation", de Ken (@bendoescareer), em https://kenisbuilding.com/resources — 3 skills para Claude Code (`ux-motion`, `ui-principles` e `ui-principles-3`), sintetizadas aqui em português. Licença não informada na página de origem. O reel "19 Principles of UX & Animation (In under 20 seconds)" destaca 19 destes 58 princípios — veja o mapa no fim.

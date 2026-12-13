@@ -1,3 +1,8 @@
+---
+name: cinematic-skills
+description: "Dirige filmes em vez de só gerá-los: planeja e revisa shots com linguagem de câmera precisa (shot-director) e transforma imagens estáticas em filme com parallax 3D real (still-to-film), para qualquer agente e qualquer modelo, a partir do cinematic-skills de AustinZ21."
+---
+
 # Direção Cinematográfica com IA — cinematic-skills
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: pagamentos-x402-agentes
+description: "Cobra e paga por APIs com o protocolo x402: o agente paga por chamada em USDC na rede Base, sem conta e sem cartão, com teste em rede de teste antes de qualquer valor real."
+---
+
 # Pagamentos x402 por Agentes
 
 ## Quando usar

@@ -1,3 +1,8 @@
+---
+name: onboarding-paywall-playbook
+description: "Desenha ou diagnostica o funil de onboarding e paywall de um app de consumo que vende o resultado antes do preço, com o playbook do Cal AI e o caso Enxovaly."
+---
+
 # Onboarding e Paywall que Convertem
 
 ## Quando usar

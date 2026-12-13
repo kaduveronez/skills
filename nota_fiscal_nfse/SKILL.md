@@ -1,3 +1,8 @@
+---
+name: nota-fiscal-nfse
+description: "Emite nota fiscal de serviço (NFS-e) pelo Sistema Nacional (Emissor Nacional) direto na API oficial do governo, com o certificado digital A1 da empresa e aprovação antes de cada envio."
+---
+
 # Nota Fiscal de Serviço (NFS-e) pelo Emissor Nacional
 
 ## Quando usar
