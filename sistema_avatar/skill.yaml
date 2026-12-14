@@ -1,0 +1,5 @@
+name: "sistema_avatar"
+title: "Sistema de Avatar — fallback, cor determinística e presença"
+description: "Implementa um componente de avatar robusto em 6 regras: cadeia de fallback foto→iniciais→ícone, cor determinística derivada do nome, duas iniciais (uma em 16px), pilha de grupo com teto de 4 + contador, presença em anel e escala fechada de 24/32/48px. Use ao criar ou revisar avatares, listas de usuários, comentários, presença online ou grupos de participantes em qualquer interface."
+category: "Work and knowledge"
+include_in_prompt: false

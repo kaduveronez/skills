@@ -23,7 +23,9 @@
         "./web_design_guidelines",
         "./landing_premium_sem_sinais_ia",
         "./design_canvas",
-        "./arte_algoritmica"
+        "./arte_algoritmica",
+        "./design_anti_slop_claude",
+        "./sistema_avatar"
       ]
     },
     {
@@ -61,7 +63,8 @@
         "./video_editor_method",
         "./claude_video",
         "./cinematic_skills",
-        "./rea_video"
+        "./rea_video",
+        "./editor_video_claude_code"
       ]
     },
     {
@@ -81,7 +84,9 @@
         "./pagamentos_x402_agentes",
         "./pixel_agents_vscode",
         "./teste_webapp",
-        "./liquid_software"
+        "./liquid_software",
+        "./qualidade_codigo_ia",
+        "./preview_local_vscode"
       ]
     },
     {
@@ -99,7 +104,8 @@
         "./linkedin_ads",
         "./marketing_para_agentes",
         "./onboarding_paywall_playbook",
-        "./nota_fiscal_nfse"
+        "./nota_fiscal_nfse",
+        "./milhas_viagem_ia"
       ]
     },
     {

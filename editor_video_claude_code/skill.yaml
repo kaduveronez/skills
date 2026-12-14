@@ -1,0 +1,5 @@
+name: "editor_video_claude_code"
+title: "Editor de Vídeo no Claude Code — arquivo único e estilo por referências"
+description: "Monta e opera um editor de vídeo no Claude Code a partir de um único arquivo de instruções e uma pasta local: corta pausas e erros, cria animações e efeitos sonoros, gera legenda palavra por palavra e aprende um estilo a partir de 3–5 vídeos de referência, inspirando-se sem copiar. Use quando o usuário quiser editar uma gravação bruta conversando com o agente, personalizar o editor com referências e revisar o resultado antes de exportar."
+category: "Work and knowledge"
+include_in_prompt: false

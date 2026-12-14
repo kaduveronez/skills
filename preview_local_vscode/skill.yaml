@@ -1,0 +1,5 @@
+name: "preview_local_vscode"
+title: "Preview Local pelo VS Code (Port Forwarding)"
+description: "Compartilha um servidor local pelo port forwarding do VS Code (dev tunnels), gerando URL acessível de outro navegador sem deploy; use para mostrar preview, testar no celular ou receber webhook, sempre com visibilidade privada por padrão e fechando o túnel ao terminar."
+category: "Work and knowledge"
+include_in_prompt: false

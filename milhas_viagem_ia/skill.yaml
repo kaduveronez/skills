@@ -1,0 +1,5 @@
+name: "milhas_viagem_ia"
+title: "Milhas e Viagem com IA — Travel Hacking Toolkit"
+description: "Busca emissões com milhas e compara pontos versus dinheiro usando o Travel Hacking Toolkit, calculando transferência de pontos do cartão e bônus sem transferir antes de confirmar o assento; use ao planejar viagem com milhas, avaliar alerta de voo ou decidir entre pagar em pontos ou em dinheiro."
+category: "Work and knowledge"
+include_in_prompt: false

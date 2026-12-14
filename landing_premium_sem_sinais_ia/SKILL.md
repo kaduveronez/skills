@@ -99,6 +99,30 @@ description: "Audita uma landing page em busca dos sinais que denunciam design f
 
 - Deixe o botão de ação dizer o que acontece depois do clique.
 
+## Crítica e redesign de landing — método em 6 movimentos
+
+- Use este método quando a página já existe mas não converte porque o hero é genérico, sem foco e sem personalidade, mesmo que ela não tenha cara de IA.
+
+- Ele complementa a auditoria dos 20 sinais: a auditoria caça os clichês visuais de IA e este método caça a falta de oferta clara, na ordem da crítica para o redesign.
+
+- A partir da crítica e do redesign do site da agência Wikala feitos por @ayzz.thedesigner, generalizado para qualquer landing de serviço ou produto.
+
+- Primeiro movimento, diagnostique o hero antes de redesenhar qualquer coisa e liste o que falta: o que a empresa faz, para quem e por que ela, em uma leitura de poucos segundos.
+
+- Segundo movimento, troque a headline vaga por uma oferta direta que diga o que é, para quem é e qual resultado entrega, aplicando a regra do título da seção O texto da página.
+
+- Terceiro movimento, coloque uma figura visual ligada ao negócio como elemento principal do hero, mostrando o trabalho, o produto ou o universo da empresa em vez de imagem genérica de banco, porque é daí que vem a personalidade que faltava.
+
+- Quarto movimento, troque a prova social genérica por um case específico, com cliente, contexto e resultado nomeados, em vez de logos soltos e números sem fonte.
+
+- Quinto movimento, mostre o processo em passos curtos e contáveis, quatro no caso Wikala, para o visitante entender como funciona antes de ser chamado para agir.
+
+- Sexto movimento, feche com depoimentos de clientes e um CTA claro, com o botão dizendo o que acontece depois do clique, como manda a seção O texto da página.
+
+- Não invente case nem depoimento para preencher o movimento: se a prova real não existe, marque a lacuna para o usuário e siga com os outros movimentos.
+
+- Entregue a crítica movimento a movimento, cada problema do antes ligado à mudança do depois, junto com a comparação lado a lado da seção Apresente o resultado.
+
 ## Apresente o resultado
 
 - Entregue a lista da auditoria com cada sinal e o lugar onde ele estava.

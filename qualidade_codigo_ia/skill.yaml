@@ -1,0 +1,5 @@
+name: "qualidade_codigo_ia"
+title: "Qualidade de Código Gerado por IA — Ponytail, Pstack e revisão termo-nuclear"
+description: "Mantém qualidade e simplicidade em código gerado por IA: menor mudança que resolve o problema (Ponytail), princípios de subtração do Pstack e revisão termo-nuclear pré-PR repetida em loop até não achar simplificação. Use antes de abrir PR, ao revisar diff grande de agente ou quando o código gerado inchou."
+category: "Work and knowledge"
+include_in_prompt: false

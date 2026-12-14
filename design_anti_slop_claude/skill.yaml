@@ -1,0 +1,5 @@
+name: "design_anti_slop_claude"
+title: "Setup Anti-Slop para o Claude — sites sem cara de IA"
+description: "Monta o setup anti-cara-de-IA do Claude Code para desenhar sites profissionais: escolhe um ponto de partida entre Hallmark, Taste, Impeccable e Astryx, instala na ordem certa, usa sites de referência como direção de arte e fecha o loop com Figma MCP e Playwright tirando print do próprio resultado. Use ao começar um site ou landing com o Claude, ao montar o ambiente de design do agente ou quando a página sai com cara de IA apesar das ferramentas instaladas."
+category: "Work and knowledge"
+include_in_prompt: false

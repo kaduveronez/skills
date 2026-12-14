@@ -55,6 +55,32 @@ description: "Desenha o som de um comercial em motion 3D e monta o Reels em volt
 
 - Busque efeitos na Pixabay e no Freesound e filtre por CC0 no Freesound.
 
+## Kit de som com IA — Openverse, RealSFX e Earshot
+
+- Monte o kit nesta ordem quando o agente for sonorizar sozinho: ache o som pronto no Openverse, coloque cada som no quadro exato com o RealSFX e só gere com o Earshot o que não existir em biblioteca nenhuma. Kit do reel de @ultra.skills, com as três ferramentas conferidas nas fontes primárias em 2026-12-14.
+
+- Busque efeitos e trilhas na API pública do Openverse (projeto do WordPress), sem chave de API: `GET https://api.openverse.org/v1/audio/?q=whoosh&license=cc0&page_size=10`. São mais de 5 milhões de áudios abertos do Freesound, do Jamendo e do Wikimedia Commons, e cada resultado traz o arquivo, o criador, a licença e a página de origem.
+
+- Filtre por `license=cc0` para conteúdo de marca, porque CC0 é domínio público e não pede crédito. Use `license_type=commercial` só aceitando CC BY ou CC BY-SA com o crédito do autor na legenda, e nunca use licença NC (não comercial) em comercial.
+
+- Confira a licença caso a caso antes de usar: o Openverse indexa a licença declarada, mas não a garante. Abra o `foreign_landing_url` do resultado, confirme a licença na página de origem e guarde título, criador, licença e link junto do arquivo baixado.
+
+- Coloque os sons no quadro exato com o RealSFX, skill gratuita do Claude Code em https://github.com/Clipwing/skills (pasta `skills/real-sfx`): ele lê o vídeo ou a timeline, acha os momentos que pedem som, escolhe gravações reais da sua biblioteca, mantém voz e música intactas e devolve um MP4 novo mais a trilha de efeitos separada para remexer no editor.
+
+- Instale o RealSFX copiando a pasta para `~/.claude/skills/real-sfx` e reiniciando o Claude Code. Ele precisa de Python 3.9+ e FFmpeg no PATH (no Mac, `brew install ffmpeg-full`, porque o FFmpeg comum não tem os filtros que ele usa).
+
+- Alimente a biblioteca do RealSFX, porque ele não vem com sons: o `--uisfx` do setup baixa 78 sons de interface CC0 para começar, e o resto (whooshes, hits, foley) vem dos downloads do Openverse, do Freesound com filtro CC0 ou da Pixabay, apontados com `--library`.
+
+- Trate a licença do RealSFX com ressalva: o repositório não declara licença dos scripts (artigos sobre o kit dizem MIT, não confirmado no repo em 2026-12-14); os 78 sons de interface são CC0 segundo o README dele.
+
+- Gere o som que falta com o Earshot, em https://github.com/Leonxlnx/earshot (MIT): `earshot make "passo no cascalho"` renderiza um som novo de um catálogo de 922 designs, os realistas aprendidos de gravações em domínio público, e `earshot build` monta o que o catálogo não tem a partir de partes gravadas. Roda local em CPU como CLI, pacote Python, servidor MCP ou plugin do Claude Code, e o som gerado é seu para usar.
+
+- Instale o Earshot com `npx skills add Leonxlnx/earshot` para as skills do agente e `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"` para a ferramenta. Não instale `earshot` do PyPI, porque o nome lá pertence a outro projeto.
+
+- Use a medição do Earshot a seu favor: cada som sai com duração, instante do pico e LUFS medidos, o que ajuda a casar o nível do efeito com a mixagem. Ouça você mesmo antes de publicar, porque ele não julga gosto nem licença.
+
+- Normalize a entrega para -14 LUFS integrados, o alvo das plataformas de vídeo curto, mantendo a voz na frente e a música e os efeitos abaixo dela como na mixagem acima. Confira o resultado no celular antes de postar.
+
 ## Do comercial ao Reels
 
 - Lembre que os comerciais sozinhos são portfólio e que a montagem em volta deles faz o Reels funcionar.
